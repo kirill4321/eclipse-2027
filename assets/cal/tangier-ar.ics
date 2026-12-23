@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-tangier-ar@kirill4321.github.io
+DTSTAMP:20261223T200000Z
+DTSTART:20270802T074050Z
+DTEND:20270802T100020Z
+SUMMARY:كسوف كلي للشمس في طنجة
+LOCATION:طنجة
+DESCRIPTION:يبدأ الكسوف الجزئي 07:40. ظلام كلي م
+ ن 08:44 لمدة 4 د 50 ث تقريبًا. ينتهي 10:00. المو
+ اعيد محلية. ارتدِ نظارات الكسوف إلا أثن
+ اء الظلام الكلي. https://kirill4321.github.io/eclipse-2027
+ /ar/tangier/
+URL:https://kirill4321.github.io/eclipse-2027/ar/tangier/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:كسوف كلي للشمس في طنجة
+END:VALARM
+END:VEVENT
+END:VCALENDAR

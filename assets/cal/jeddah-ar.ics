@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-jeddah-ar@kirill4321.github.io
+DTSTAMP:20261223T200000Z
+DTSTART:20270802T090030Z
+DTEND:20270802T114330Z
+SUMMARY:كسوف كلي للشمس في جدة
+LOCATION:جدة
+DESCRIPTION:يبدأ الكسوف الجزئي 12:00. ظلام كلي م
+ ن 13:22 لمدة 5 د 55 ث تقريبًا. ينتهي 14:43. المو
+ اعيد محلية. ارتدِ نظارات الكسوف إلا أثن
+ اء الظلام الكلي. https://kirill4321.github.io/eclipse-2027
+ /ar/jeddah/
+URL:https://kirill4321.github.io/eclipse-2027/ar/jeddah/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:كسوف كلي للشمس في جدة
+END:VALARM
+END:VEVENT
+END:VCALENDAR

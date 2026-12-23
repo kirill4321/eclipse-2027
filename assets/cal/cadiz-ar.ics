@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-cadiz-ar@kirill4321.github.io
+DTSTAMP:20261223T200000Z
+DTSTART:20270802T074050Z
+DTEND:20270802T095930Z
+SUMMARY:كسوف كلي للشمس في قادس
+LOCATION:قادس
+DESCRIPTION:يبدأ الكسوف الجزئي 09:40. ظلام كلي م
+ ن 10:45 لمدة 2 د 55 ث تقريبًا. ينتهي 11:59. المو
+ اعيد محلية. ارتدِ نظارات الكسوف إلا أثن
+ اء الظلام الكلي. https://kirill4321.github.io/eclipse-2027
+ /ar/cadiz/
+URL:https://kirill4321.github.io/eclipse-2027/ar/cadiz/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:كسوف كلي للشمس في قادس
+END:VALARM
+END:VEVENT
+END:VCALENDAR

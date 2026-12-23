@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-marbella-fr@kirill4321.github.io
+DTSTAMP:20261223T200000Z
+DTSTART:20270802T074150Z
+DTEND:20270802T100150Z
+SUMMARY:Éclipse totale de Soleil : Marbella
+LOCATION:Marbella
+DESCRIPTION:L’éclipse partielle commence à 09:41. Obscurité totale 
+ à partir de 10:46 pendant environ 3 min 20 s. Fin à 12:01. Heures loc
+ ales. Portez des lunettes d’éclipse sauf pendant l’obscurité tota
+ le. https://kirill4321.github.io/eclipse-2027/fr/marbella/
+URL:https://kirill4321.github.io/eclipse-2027/fr/marbella/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Éclipse totale de Soleil : Marbella
+END:VALARM
+END:VEVENT
+END:VCALENDAR

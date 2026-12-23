@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-tetouan-en@kirill4321.github.io
+DTSTAMP:20261223T200000Z
+DTSTART:20270802T074100Z
+DTEND:20270802T100110Z
+SUMMARY:Total solar eclipse in Tetouan
+LOCATION:Tetouan
+DESCRIPTION:Partial eclipse starts 07:41. Total darkness from 08:45 for 
+ about 4 min 50 s. The eclipse ends 10:01. Local times. Wear eclipse gla
+ sses except during total darkness. https://kirill4321.github.io/eclipse
+ -2027/tetouan/
+URL:https://kirill4321.github.io/eclipse-2027/tetouan/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Total solar eclipse in Tetouan
+END:VALARM
+END:VEVENT
+END:VCALENDAR

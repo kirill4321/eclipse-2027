@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-vejer-en@kirill4321.github.io
+DTSTAMP:20261223T200000Z
+DTSTART:20270802T074100Z
+DTEND:20270802T100000Z
+SUMMARY:Total solar eclipse in Vejer de la Frontera
+LOCATION:Vejer de la Frontera
+DESCRIPTION:Partial eclipse starts 09:41. Total darkness from 10:45 for 
+ about 4 min 5 s. The eclipse ends 12:00. Local times. Wear eclipse glas
+ ses except during total darkness. https://kirill4321.github.io/eclipse-
+ 2027/vejer/
+URL:https://kirill4321.github.io/eclipse-2027/vejer/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Total solar eclipse in Vejer de la Frontera
+END:VALARM
+END:VEVENT
+END:VCALENDAR

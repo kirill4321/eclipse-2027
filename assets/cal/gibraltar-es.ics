@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-gibraltar-es@kirill4321.github.io
+DTSTAMP:20261223T200000Z
+DTSTART:20270802T074120Z
+DTEND:20270802T100100Z
+SUMMARY:Eclipse total de Sol en Gibraltar
+LOCATION:Gibraltar
+DESCRIPTION:El eclipse parcial empieza a las 09:41. Oscuridad total desd
+ e las 10:45 durante unos 4 min 30 s. Termina a las 12:01. Horas locales
+ . Usa gafas de eclipse salvo durante la oscuridad total. https://kirill
+ 4321.github.io/eclipse-2027/es/gibraltar/
+URL:https://kirill4321.github.io/eclipse-2027/es/gibraltar/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Eclipse total de Sol en Gibraltar
+END:VALARM
+END:VEVENT
+END:VCALENDAR

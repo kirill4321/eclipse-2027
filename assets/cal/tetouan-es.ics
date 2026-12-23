@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-tetouan-es@kirill4321.github.io
+DTSTAMP:20261223T200000Z
+DTSTART:20270802T074100Z
+DTEND:20270802T100110Z
+SUMMARY:Eclipse total de Sol en Tetuán
+LOCATION:Tetuán
+DESCRIPTION:El eclipse parcial empieza a las 07:41. Oscuridad total desd
+ e las 08:45 durante unos 4 min 50 s. Termina a las 10:01. Horas locales
+ . Usa gafas de eclipse salvo durante la oscuridad total. https://kirill
+ 4321.github.io/eclipse-2027/es/tetouan/
+URL:https://kirill4321.github.io/eclipse-2027/es/tetouan/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Eclipse total de Sol en Tetuán
+END:VALARM
+END:VEVENT
+END:VCALENDAR

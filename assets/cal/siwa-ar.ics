@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-siwa-ar@kirill4321.github.io
+DTSTAMP:20261223T200000Z
+DTSTART:20270802T082220Z
+DTEND:20270802T110800Z
+SUMMARY:كسوف كلي للشمس في سيوة
+LOCATION:سيوة
+DESCRIPTION:يبدأ الكسوف الجزئي 11:22. ظلام كلي م
+ ن 12:42 لمدة 5 د 30 ث تقريبًا. ينتهي 14:08. المو
+ اعيد محلية. ارتدِ نظارات الكسوف إلا أثن
+ اء الظلام الكلي. https://kirill4321.github.io/eclipse-2027
+ /ar/siwa/
+URL:https://kirill4321.github.io/eclipse-2027/ar/siwa/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:كسوف كلي للشمس في سيوة
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-jeddah-en@kirill4321.github.io
+DTSTAMP:20261223T200000Z
+DTSTART:20270802T090030Z
+DTEND:20270802T114330Z
+SUMMARY:Total solar eclipse in Jeddah
+LOCATION:Jeddah
+DESCRIPTION:Partial eclipse starts 12:00. Total darkness from 13:22 for 
+ about 5 min 55 s. The eclipse ends 14:43. Local times. Wear eclipse gla
+ sses except during total darkness. https://kirill4321.github.io/eclipse
+ -2027/jeddah/
+URL:https://kirill4321.github.io/eclipse-2027/jeddah/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Total solar eclipse in Jeddah
+END:VALARM
+END:VEVENT
+END:VCALENDAR

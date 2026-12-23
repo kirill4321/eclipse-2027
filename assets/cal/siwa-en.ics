@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-siwa-en@kirill4321.github.io
+DTSTAMP:20261223T200000Z
+DTSTART:20270802T082220Z
+DTEND:20270802T110800Z
+SUMMARY:Total solar eclipse in Siwa
+LOCATION:Siwa
+DESCRIPTION:Partial eclipse starts 11:22. Total darkness from 12:42 for 
+ about 5 min 30 s. The eclipse ends 14:08. Local times. Wear eclipse gla
+ sses except during total darkness. https://kirill4321.github.io/eclipse
+ -2027/siwa/
+URL:https://kirill4321.github.io/eclipse-2027/siwa/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Total solar eclipse in Siwa
+END:VALARM
+END:VEVENT
+END:VCALENDAR

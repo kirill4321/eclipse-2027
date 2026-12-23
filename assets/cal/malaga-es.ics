@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-malaga-es@kirill4321.github.io
+DTSTAMP:20261223T200000Z
+DTSTART:20270802T074210Z
+DTEND:20270802T100230Z
+SUMMARY:Eclipse total de Sol en Málaga
+LOCATION:Málaga
+DESCRIPTION:El eclipse parcial empieza a las 09:42. Oscuridad total desd
+ e las 10:48 durante unos 1 min 50 s. Termina a las 12:02. Horas locales
+ . Usa gafas de eclipse salvo durante la oscuridad total. https://kirill
+ 4321.github.io/eclipse-2027/es/malaga/
+URL:https://kirill4321.github.io/eclipse-2027/es/malaga/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Eclipse total de Sol en Málaga
+END:VALARM
+END:VEVENT
+END:VCALENDAR

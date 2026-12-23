@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-djerba-ar@kirill4321.github.io
+DTSTAMP:20261223T200000Z
+DTSTART:20270802T075640Z
+DTEND:20270802T103240Z
+SUMMARY:كسوف كلي للشمس في جربة
+LOCATION:جربة
+DESCRIPTION:يبدأ الكسوف الجزئي 08:56. ظلام كلي م
+ ن 10:09 لمدة 4 د 40 ث تقريبًا. ينتهي 11:32. المو
+ اعيد محلية. ارتدِ نظارات الكسوف إلا أثن
+ اء الظلام الكلي. https://kirill4321.github.io/eclipse-2027
+ /ar/djerba/
+URL:https://kirill4321.github.io/eclipse-2027/ar/djerba/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:كسوف كلي للشمس في جربة
+END:VALARM
+END:VEVENT
+END:VCALENDAR

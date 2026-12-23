@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-cadiz-en@kirill4321.github.io
+DTSTAMP:20261223T200000Z
+DTSTART:20270802T074050Z
+DTEND:20270802T095930Z
+SUMMARY:Total solar eclipse in Cádiz
+LOCATION:Cádiz
+DESCRIPTION:Partial eclipse starts 09:40. Total darkness from 10:45 for 
+ about 2 min 55 s. The eclipse ends 11:59. Local times. Wear eclipse gla
+ sses except during total darkness. https://kirill4321.github.io/eclipse
+ -2027/cadiz/
+URL:https://kirill4321.github.io/eclipse-2027/cadiz/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Total solar eclipse in Cádiz
+END:VALARM
+END:VEVENT
+END:VCALENDAR

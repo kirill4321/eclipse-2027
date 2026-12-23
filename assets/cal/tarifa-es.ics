@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-tarifa-es@kirill4321.github.io
+DTSTAMP:20261223T200000Z
+DTSTART:20270802T074100Z
+DTEND:20270802T100040Z
+SUMMARY:Eclipse total de Sol en Tarifa
+LOCATION:Tarifa
+DESCRIPTION:El eclipse parcial empieza a las 09:41. Oscuridad total desd
+ e las 10:45 durante unos 4 min 40 s. Termina a las 12:00. Horas locales
+ . Usa gafas de eclipse salvo durante la oscuridad total. https://kirill
+ 4321.github.io/eclipse-2027/es/tarifa/
+URL:https://kirill4321.github.io/eclipse-2027/es/tarifa/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Eclipse total de Sol en Tarifa
+END:VALARM
+END:VEVENT
+END:VCALENDAR

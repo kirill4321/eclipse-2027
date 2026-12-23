@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-luxor-es@kirill4321.github.io
+DTSTAMP:20261223T200000Z
+DTSTART:20270802T084030Z
+DTEND:20270802T112630Z
+SUMMARY:Eclipse total de Sol en Lúxor
+LOCATION:Lúxor
+DESCRIPTION:El eclipse parcial empieza a las 11:40. Oscuridad total desd
+ e las 13:02 durante unos 6 min 20 s. Termina a las 14:26. Horas locales
+ . Usa gafas de eclipse salvo durante la oscuridad total. https://kirill
+ 4321.github.io/eclipse-2027/es/luxor/
+URL:https://kirill4321.github.io/eclipse-2027/es/luxor/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Eclipse total de Sol en Lúxor
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-oran-es@kirill4321.github.io
+DTSTAMP:20261223T200000Z
+DTSTART:20270802T074440Z
+DTEND:20270802T100920Z
+SUMMARY:Eclipse total de Sol en Orán
+LOCATION:Orán
+DESCRIPTION:El eclipse parcial empieza a las 08:44. Oscuridad total desd
+ e las 09:51 durante unos 5 min 10 s. Termina a las 11:09. Horas locales
+ . Usa gafas de eclipse salvo durante la oscuridad total. https://kirill
+ 4321.github.io/eclipse-2027/es/oran/
+URL:https://kirill4321.github.io/eclipse-2027/es/oran/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Eclipse total de Sol en Orán
+END:VALARM
+END:VEVENT
+END:VCALENDAR

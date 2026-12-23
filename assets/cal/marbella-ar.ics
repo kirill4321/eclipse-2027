@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-marbella-ar@kirill4321.github.io
+DTSTAMP:20261223T200000Z
+DTSTART:20270802T074150Z
+DTEND:20270802T100150Z
+SUMMARY:كسوف كلي للشمس في ماربيا
+LOCATION:ماربيا
+DESCRIPTION:يبدأ الكسوف الجزئي 09:41. ظلام كلي م
+ ن 10:46 لمدة 3 د 20 ث تقريبًا. ينتهي 12:01. المو
+ اعيد محلية. ارتدِ نظارات الكسوف إلا أثن
+ اء الظلام الكلي. https://kirill4321.github.io/eclipse-2027
+ /ar/marbella/
+URL:https://kirill4321.github.io/eclipse-2027/ar/marbella/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:كسوف كلي للشمس في ماربيا
+END:VALARM
+END:VEVENT
+END:VCALENDAR

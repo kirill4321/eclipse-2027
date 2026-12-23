@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-tangier-fr@kirill4321.github.io
+DTSTAMP:20261223T200000Z
+DTSTART:20270802T074050Z
+DTEND:20270802T100020Z
+SUMMARY:Éclipse totale de Soleil : Tanger
+LOCATION:Tanger
+DESCRIPTION:L’éclipse partielle commence à 07:40. Obscurité totale 
+ à partir de 08:44 pendant environ 4 min 50 s. Fin à 10:00. Heures loc
+ ales. Portez des lunettes d’éclipse sauf pendant l’obscurité tota
+ le. https://kirill4321.github.io/eclipse-2027/fr/tangier/
+URL:https://kirill4321.github.io/eclipse-2027/fr/tangier/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Éclipse totale de Soleil : Tanger
+END:VALARM
+END:VEVENT
+END:VCALENDAR

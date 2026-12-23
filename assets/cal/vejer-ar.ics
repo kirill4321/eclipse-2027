@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-vejer-ar@kirill4321.github.io
+DTSTAMP:20261223T200000Z
+DTSTART:20270802T074100Z
+DTEND:20270802T100000Z
+SUMMARY:كسوف كلي للشمس في بيخير دي لا فرونت
+ يرا
+LOCATION:بيخير دي لا فرونتيرا
+DESCRIPTION:يبدأ الكسوف الجزئي 09:41. ظلام كلي م
+ ن 10:45 لمدة 4 د 5 ث تقريبًا. ينتهي 12:00. المو
+ اعيد محلية. ارتدِ نظارات الكسوف إلا أثن
+ اء الظلام الكلي. https://kirill4321.github.io/eclipse-2027
+ /ar/vejer/
+URL:https://kirill4321.github.io/eclipse-2027/ar/vejer/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:كسوف كلي للشمس في بيخير دي لا فرو
+ نتيرا
+END:VALARM
+END:VEVENT
+END:VCALENDAR

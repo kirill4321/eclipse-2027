@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-jeddah-es@kirill4321.github.io
+DTSTAMP:20261223T200000Z
+DTSTART:20270802T090030Z
+DTEND:20270802T114330Z
+SUMMARY:Eclipse total de Sol en Yeda
+LOCATION:Yeda
+DESCRIPTION:El eclipse parcial empieza a las 12:00. Oscuridad total desd
+ e las 13:22 durante unos 5 min 55 s. Termina a las 14:43. Horas locales
+ . Usa gafas de eclipse salvo durante la oscuridad total. https://kirill
+ 4321.github.io/eclipse-2027/es/jeddah/
+URL:https://kirill4321.github.io/eclipse-2027/es/jeddah/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Eclipse total de Sol en Yeda
+END:VALARM
+END:VEVENT
+END:VCALENDAR
