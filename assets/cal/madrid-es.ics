@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-madrid-es@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T074533Z
+DTEND:20270802T100242Z
+SUMMARY:Eclipse parcial de Sol en Madrid
+LOCATION:Madrid
+DESCRIPTION:El eclipse parcial empieza a las 09:45\, máximo (86 %) a la
+ s 10:51 y termina a las 12:02. Horas locales. Usa gafas de eclipse todo
+  el tiempo. https://kirill4321.github.io/eclipse-2027/es/madrid/
+URL:https://kirill4321.github.io/eclipse-2027/es/madrid/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Eclipse parcial de Sol en Madrid
+END:VALARM
+END:VEVENT
+END:VCALENDAR

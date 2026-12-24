@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-hurghada-en@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T084111Z
+DTEND:20270802T112522Z
+SUMMARY:Partial solar eclipse in Hurghada
+LOCATION:Hurghada
+DESCRIPTION:Partial eclipse starts 11:41\, most covered (98%) at 13:05\,
+  ends 14:25. Local times. Wear eclipse glasses the whole time. https://
+ kirill4321.github.io/eclipse-2027/hurghada/
+URL:https://kirill4321.github.io/eclipse-2027/hurghada/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Partial solar eclipse in Hurghada
+END:VALARM
+END:VEVENT
+END:VCALENDAR

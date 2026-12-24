@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-mecca-en@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T090206Z
+DTEND:20270802T114441Z
+SUMMARY:Total solar eclipse in Mecca
+LOCATION:Mecca
+DESCRIPTION:Partial eclipse starts 12:02. Total darkness from 13:24 for 
+ about 5 min 5 s. The eclipse ends 14:44. Local times. Wear eclipse glas
+ ses except during total darkness. https://kirill4321.github.io/eclipse-
+ 2027/mecca/
+URL:https://kirill4321.github.io/eclipse-2027/mecca/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Total solar eclipse in Mecca
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-algiers-ar@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T074824Z
+DTEND:20270802T101537Z
+SUMMARY:كسوف جزئي للشمس في الجزائر العاصمة
+LOCATION:الجزائر العاصمة
+DESCRIPTION:يبدأ الكسوف الجزئي 08:48، والذروة (9
+ 9.8%) 09:59، وينتهي 11:15. المواعيد محلية. ارتد
+ ِ نظارات الكسوف طوال الوقت. https://kirill4321.gi
+ thub.io/eclipse-2027/ar/algiers/
+URL:https://kirill4321.github.io/eclipse-2027/ar/algiers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:كسوف جزئي للشمس في الجزائر العاص
+ مة
+END:VALARM
+END:VEVENT
+END:VCALENDAR

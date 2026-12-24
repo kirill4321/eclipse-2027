@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-algeciras-en@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T074107Z
+DTEND:20270802T100057Z
+SUMMARY:Total solar eclipse in Algeciras
+LOCATION:Algeciras
+DESCRIPTION:Partial eclipse starts 09:41. Total darkness from 10:45 for 
+ about 4 min 30 s. The eclipse ends 12:00. Local times. Wear eclipse gla
+ sses except during total darkness. https://kirill4321.github.io/eclipse
+ -2027/algeciras/
+URL:https://kirill4321.github.io/eclipse-2027/algeciras/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Total solar eclipse in Algeciras
+END:VALARM
+END:VEVENT
+END:VCALENDAR

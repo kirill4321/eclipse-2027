@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-al-hoceima-es@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T074143Z
+DTEND:20270802T100337Z
+SUMMARY:Eclipse total de Sol en Alhucemas
+LOCATION:Alhucemas
+DESCRIPTION:El eclipse parcial empieza a las 07:41. Oscuridad total desd
+ e las 08:47 durante unos 4 min 25 s. Termina a las 10:03. Horas locales
+ . Usa gafas de eclipse salvo durante la oscuridad total. https://kirill
+ 4321.github.io/eclipse-2027/es/al-hoceima/
+URL:https://kirill4321.github.io/eclipse-2027/es/al-hoceima/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Eclipse total de Sol en Alhucemas
+END:VALARM
+END:VEVENT
+END:VCALENDAR

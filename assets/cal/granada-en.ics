@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-granada-en@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T074302Z
+DTEND:20270802T100351Z
+SUMMARY:Partial solar eclipse in Granada
+LOCATION:Granada
+DESCRIPTION:Partial eclipse starts 09:43\, most covered (99.2%) at 10:50
+ \, ends 12:03. Local times. Wear eclipse glasses the whole time. https:
+ //kirill4321.github.io/eclipse-2027/granada/
+URL:https://kirill4321.github.io/eclipse-2027/granada/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Partial solar eclipse in Granada
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-hurghada-ar@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T084111Z
+DTEND:20270802T112522Z
+SUMMARY:كسوف جزئي للشمس في الغردقة
+LOCATION:الغردقة
+DESCRIPTION:يبدأ الكسوف الجزئي 11:41، والذروة (9
+ 8%) 13:05، وينتهي 14:25. المواعيد محلية. ارتدِ
+  نظارات الكسوف طوال الوقت. https://kirill4321.gith
+ ub.io/eclipse-2027/ar/hurghada/
+URL:https://kirill4321.github.io/eclipse-2027/ar/hurghada/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:كسوف جزئي للشمس في الغردقة
+END:VALARM
+END:VEVENT
+END:VCALENDAR

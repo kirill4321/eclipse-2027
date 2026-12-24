@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-casablanca-fr@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T073831Z
+DTEND:20270802T095720Z
+SUMMARY:Éclipse partielle de Soleil à Casablanca
+LOCATION:Casablanca
+DESCRIPTION:L’éclipse partielle commence à 07:38\, maximum (97 %) à
+  08:44\, fin à 09:57. Heures locales. Portez des lunettes d’éclipse
+  tout le temps. https://kirill4321.github.io/eclipse-2027/fr/casablanca
+ /
+URL:https://kirill4321.github.io/eclipse-2027/fr/casablanca/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Éclipse partielle de Soleil à Casablanca
+END:VALARM
+END:VEVENT
+END:VCALENDAR

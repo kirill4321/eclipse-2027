@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-casablanca-en@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T073831Z
+DTEND:20270802T095720Z
+SUMMARY:Partial solar eclipse in Casablanca
+LOCATION:Casablanca
+DESCRIPTION:Partial eclipse starts 07:38\, most covered (97%) at 08:44\,
+  ends 09:57. Local times. Wear eclipse glasses the whole time. https://
+ kirill4321.github.io/eclipse-2027/casablanca/
+URL:https://kirill4321.github.io/eclipse-2027/casablanca/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Partial solar eclipse in Casablanca
+END:VALARM
+END:VEVENT
+END:VCALENDAR

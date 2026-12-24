@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-algiers-fr@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T074824Z
+DTEND:20270802T101537Z
+SUMMARY:Éclipse partielle de Soleil à Alger
+LOCATION:Alger
+DESCRIPTION:L’éclipse partielle commence à 08:48\, maximum (99.8 %) 
+ à 09:59\, fin à 11:15. Heures locales. Portez des lunettes d’éclip
+ se tout le temps. https://kirill4321.github.io/eclipse-2027/fr/algiers/
+URL:https://kirill4321.github.io/eclipse-2027/fr/algiers/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Éclipse partielle de Soleil à Alger
+END:VALARM
+END:VEVENT
+END:VCALENDAR

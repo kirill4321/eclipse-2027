@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-rabat-ar@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T073910Z
+DTEND:20270802T095839Z
+SUMMARY:كسوف جزئي للشمس في الرباط
+LOCATION:الرباط
+DESCRIPTION:يبدأ الكسوف الجزئي 07:39، والذروة (9
+ 8%) 08:45، وينتهي 09:58. المواعيد محلية. ارتدِ
+  نظارات الكسوف طوال الوقت. https://kirill4321.gith
+ ub.io/eclipse-2027/ar/rabat/
+URL:https://kirill4321.github.io/eclipse-2027/ar/rabat/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:كسوف جزئي للشمس في الرباط
+END:VALARM
+END:VEVENT
+END:VCALENDAR

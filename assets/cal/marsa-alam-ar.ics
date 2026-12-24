@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-marsa-alam-ar@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T084602Z
+DTEND:20270802T113108Z
+SUMMARY:كسوف كلي للشمس في مرسى علم
+LOCATION:مرسى علم
+DESCRIPTION:يبدأ الكسوف الجزئي 11:46. ظلام كلي م
+ ن 13:08 لمدة 5 د 25 ث تقريبًا. ينتهي 14:31. المو
+ اعيد محلية. ارتدِ نظارات الكسوف إلا أثن
+ اء الظلام الكلي. https://kirill4321.github.io/eclipse-2027
+ /ar/marsa-alam/
+URL:https://kirill4321.github.io/eclipse-2027/ar/marsa-alam/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:كسوف كلي للشمس في مرسى علم
+END:VALARM
+END:VEVENT
+END:VCALENDAR

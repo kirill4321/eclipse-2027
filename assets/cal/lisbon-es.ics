@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-lisbon-es@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T074051Z
+DTEND:20270802T095502Z
+SUMMARY:Eclipse parcial de Sol en Lisboa
+LOCATION:Lisboa
+DESCRIPTION:El eclipse parcial empieza a las 08:40\, máximo (92 %) a la
+ s 09:44 y termina a las 10:55. Horas locales. Usa gafas de eclipse todo
+  el tiempo. https://kirill4321.github.io/eclipse-2027/es/lisbon/
+URL:https://kirill4321.github.io/eclipse-2027/es/lisbon/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Eclipse parcial de Sol en Lisboa
+END:VALARM
+END:VEVENT
+END:VCALENDAR

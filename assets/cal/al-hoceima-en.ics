@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-al-hoceima-en@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T074143Z
+DTEND:20270802T100337Z
+SUMMARY:Total solar eclipse in Al Hoceima
+LOCATION:Al Hoceima
+DESCRIPTION:Partial eclipse starts 07:41. Total darkness from 08:47 for 
+ about 4 min 25 s. The eclipse ends 10:03. Local times. Wear eclipse gla
+ sses except during total darkness. https://kirill4321.github.io/eclipse
+ -2027/al-hoceima/
+URL:https://kirill4321.github.io/eclipse-2027/al-hoceima/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Total solar eclipse in Al Hoceima
+END:VALARM
+END:VEVENT
+END:VCALENDAR

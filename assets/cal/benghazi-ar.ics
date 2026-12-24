@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-benghazi-ar@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T081047Z
+DTEND:20270802T105313Z
+SUMMARY:كسوف كلي للشمس في بنغازي
+LOCATION:بنغازي
+DESCRIPTION:يبدأ الكسوف الجزئي 10:10. ظلام كلي م
+ ن 11:27 لمدة 6 د 10 ث تقريبًا. ينتهي 12:53. المو
+ اعيد محلية. ارتدِ نظارات الكسوف إلا أثن
+ اء الظلام الكلي. https://kirill4321.github.io/eclipse-2027
+ /ar/benghazi/
+URL:https://kirill4321.github.io/eclipse-2027/ar/benghazi/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:كسوف كلي للشمس في بنغازي
+END:VALARM
+END:VEVENT
+END:VCALENDAR

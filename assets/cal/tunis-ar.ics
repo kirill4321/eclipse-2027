@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-tunis-ar@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T075618Z
+DTEND:20270802T102841Z
+SUMMARY:كسوف جزئي للشمس في تونس العاصمة
+LOCATION:تونس العاصمة
+DESCRIPTION:يبدأ الكسوف الجزئي 08:56، والذروة (9
+ 7%) 10:10، وينتهي 11:28. المواعيد محلية. ارتدِ
+  نظارات الكسوف طوال الوقت. https://kirill4321.gith
+ ub.io/eclipse-2027/ar/tunis/
+URL:https://kirill4321.github.io/eclipse-2027/ar/tunis/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:كسوف جزئي للشمس في تونس العاصمة
+END:VALARM
+END:VEVENT
+END:VCALENDAR

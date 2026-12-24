@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-tunis-fr@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T075618Z
+DTEND:20270802T102841Z
+SUMMARY:Éclipse partielle de Soleil à Tunis
+LOCATION:Tunis
+DESCRIPTION:L’éclipse partielle commence à 08:56\, maximum (97 %) à
+  10:10\, fin à 11:28. Heures locales. Portez des lunettes d’éclipse
+  tout le temps. https://kirill4321.github.io/eclipse-2027/fr/tunis/
+URL:https://kirill4321.github.io/eclipse-2027/fr/tunis/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Éclipse partielle de Soleil à Tunis
+END:VALARM
+END:VEVENT
+END:VCALENDAR

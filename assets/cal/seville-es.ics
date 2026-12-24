@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-seville-es@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T074135Z
+DTEND:20270802T095957Z
+SUMMARY:Eclipse parcial de Sol en Sevilla
+LOCATION:Sevilla
+DESCRIPTION:El eclipse parcial empieza a las 09:41\, máximo (98 %) a la
+ s 10:47 y termina a las 11:59. Horas locales. Usa gafas de eclipse todo
+  el tiempo. https://kirill4321.github.io/eclipse-2027/es/seville/
+URL:https://kirill4321.github.io/eclipse-2027/es/seville/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Eclipse parcial de Sol en Sevilla
+END:VALARM
+END:VEVENT
+END:VCALENDAR

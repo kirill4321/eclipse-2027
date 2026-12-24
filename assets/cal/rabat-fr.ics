@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-rabat-fr@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T073910Z
+DTEND:20270802T095839Z
+SUMMARY:Éclipse partielle de Soleil à Rabat
+LOCATION:Rabat
+DESCRIPTION:L’éclipse partielle commence à 07:39\, maximum (98 %) à
+  08:45\, fin à 09:58. Heures locales. Portez des lunettes d’éclipse
+  tout le temps. https://kirill4321.github.io/eclipse-2027/fr/rabat/
+URL:https://kirill4321.github.io/eclipse-2027/fr/rabat/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Éclipse partielle de Soleil à Rabat
+END:VALARM
+END:VEVENT
+END:VCALENDAR

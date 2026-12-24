@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-sfax-ar@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T075630Z
+DTEND:20270802T103144Z
+SUMMARY:كسوف كلي للشمس في صفاقس
+LOCATION:صفاقس
+DESCRIPTION:يبدأ الكسوف الجزئي 08:56. ظلام كلي م
+ ن 10:08 لمدة 5 د 40 ث تقريبًا. ينتهي 11:31. المو
+ اعيد محلية. ارتدِ نظارات الكسوف إلا أثن
+ اء الظلام الكلي. https://kirill4321.github.io/eclipse-2027
+ /ar/sfax/
+URL:https://kirill4321.github.io/eclipse-2027/ar/sfax/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:كسوف كلي للشمس في صفاقس
+END:VALARM
+END:VEVENT
+END:VCALENDAR

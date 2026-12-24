@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-casablanca-ar@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T073831Z
+DTEND:20270802T095720Z
+SUMMARY:كسوف جزئي للشمس في الدار البيضاء
+LOCATION:الدار البيضاء
+DESCRIPTION:يبدأ الكسوف الجزئي 07:38، والذروة (9
+ 7%) 08:44، وينتهي 09:57. المواعيد محلية. ارتدِ
+  نظارات الكسوف طوال الوقت. https://kirill4321.gith
+ ub.io/eclipse-2027/ar/casablanca/
+URL:https://kirill4321.github.io/eclipse-2027/ar/casablanca/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:كسوف جزئي للشمس في الدار البيضاء
+END:VALARM
+END:VEVENT
+END:VCALENDAR

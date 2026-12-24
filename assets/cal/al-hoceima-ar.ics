@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-al-hoceima-ar@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T074143Z
+DTEND:20270802T100337Z
+SUMMARY:كسوف كلي للشمس في الحسيمة
+LOCATION:الحسيمة
+DESCRIPTION:يبدأ الكسوف الجزئي 07:41. ظلام كلي م
+ ن 08:47 لمدة 4 د 25 ث تقريبًا. ينتهي 10:03. المو
+ اعيد محلية. ارتدِ نظارات الكسوف إلا أثن
+ اء الظلام الكلي. https://kirill4321.github.io/eclipse-2027
+ /ar/al-hoceima/
+URL:https://kirill4321.github.io/eclipse-2027/ar/al-hoceima/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:كسوف كلي للشمس في الحسيمة
+END:VALARM
+END:VEVENT
+END:VCALENDAR

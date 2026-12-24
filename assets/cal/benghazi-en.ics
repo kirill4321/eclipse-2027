@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-benghazi-en@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T081047Z
+DTEND:20270802T105313Z
+SUMMARY:Total solar eclipse in Benghazi
+LOCATION:Benghazi
+DESCRIPTION:Partial eclipse starts 10:10. Total darkness from 11:27 for 
+ about 6 min 10 s. The eclipse ends 12:53. Local times. Wear eclipse gla
+ sses except during total darkness. https://kirill4321.github.io/eclipse
+ -2027/benghazi/
+URL:https://kirill4321.github.io/eclipse-2027/benghazi/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Total solar eclipse in Benghazi
+END:VALARM
+END:VEVENT
+END:VCALENDAR

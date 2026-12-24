@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-medina-en@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T085723Z
+DTEND:20270802T113832Z
+SUMMARY:Partial solar eclipse in Medina
+LOCATION:Medina
+DESCRIPTION:Partial eclipse starts 11:57\, most covered (94%) at 13:20\,
+  ends 14:38. Local times. Wear eclipse glasses the whole time. https://
+ kirill4321.github.io/eclipse-2027/medina/
+URL:https://kirill4321.github.io/eclipse-2027/medina/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Partial solar eclipse in Medina
+END:VALARM
+END:VEVENT
+END:VCALENDAR

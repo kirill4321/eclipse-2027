@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-cordoba-en@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T074243Z
+DTEND:20270802T100147Z
+SUMMARY:Partial solar eclipse in Córdoba
+LOCATION:Córdoba
+DESCRIPTION:Partial eclipse starts 09:42\, most covered (96%) at 10:49\,
+  ends 12:01. Local times. Wear eclipse glasses the whole time. https://
+ kirill4321.github.io/eclipse-2027/cordoba/
+URL:https://kirill4321.github.io/eclipse-2027/cordoba/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Partial solar eclipse in Córdoba
+END:VALARM
+END:VEVENT
+END:VCALENDAR

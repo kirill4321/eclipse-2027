@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-jerez-en@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T074101Z
+DTEND:20270802T095947Z
+SUMMARY:Total solar eclipse in Jerez de la Frontera
+LOCATION:Jerez de la Frontera
+DESCRIPTION:Partial eclipse starts 09:41. Total darkness from 10:46 for 
+ about 1 min 40 s. The eclipse ends 11:59. Local times. Wear eclipse gla
+ sses except during total darkness. https://kirill4321.github.io/eclipse
+ -2027/jerez/
+URL:https://kirill4321.github.io/eclipse-2027/jerez/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Total solar eclipse in Jerez de la Frontera
+END:VALARM
+END:VEVENT
+END:VCALENDAR

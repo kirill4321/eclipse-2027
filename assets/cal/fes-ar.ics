@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-fes-ar@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T074025Z
+DTEND:20270802T100148Z
+SUMMARY:كسوف جزئي للشمس في فاس
+LOCATION:فاس
+DESCRIPTION:يبدأ الكسوف الجزئي 07:40، والذروة (9
+ 8%) 08:47، وينتهي 10:01. المواعيد محلية. ارتدِ
+  نظارات الكسوف طوال الوقت. https://kirill4321.gith
+ ub.io/eclipse-2027/ar/fes/
+URL:https://kirill4321.github.io/eclipse-2027/ar/fes/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:كسوف جزئي للشمس في فاس
+END:VALARM
+END:VEVENT
+END:VCALENDAR

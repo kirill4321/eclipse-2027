@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-fes-fr@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T074025Z
+DTEND:20270802T100148Z
+SUMMARY:Éclipse partielle de Soleil à Fès
+LOCATION:Fès
+DESCRIPTION:L’éclipse partielle commence à 07:40\, maximum (98 %) à
+  08:47\, fin à 10:01. Heures locales. Portez des lunettes d’éclipse
+  tout le temps. https://kirill4321.github.io/eclipse-2027/fr/fes/
+URL:https://kirill4321.github.io/eclipse-2027/fr/fes/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Éclipse partielle de Soleil à Fès
+END:VALARM
+END:VEVENT
+END:VCALENDAR

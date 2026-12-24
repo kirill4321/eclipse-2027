@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Northlight Studio//Eclipse 2027//EN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eclipse2027-almeria-es@kirill4321.github.io
+DTSTAMP:20261224T200000Z
+DTSTART:20270802T074339Z
+DTEND:20270802T100550Z
+SUMMARY:Eclipse parcial de Sol en Almería
+LOCATION:Almería
+DESCRIPTION:El eclipse parcial empieza a las 09:43\, máximo (99.9 %) a 
+ las 10:51 y termina a las 12:05. Horas locales. Usa gafas de eclipse to
+ do el tiempo. https://kirill4321.github.io/eclipse-2027/es/almeria/
+URL:https://kirill4321.github.io/eclipse-2027/es/almeria/
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Eclipse parcial de Sol en Almería
+END:VALARM
+END:VEVENT
+END:VCALENDAR
